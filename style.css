@@ -1,0 +1,230 @@
+.product{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:80px;
+gap:80px;
+border-bottom:1px solid #e5e7eb;
+background:white;
+}
+
+.image{
+width:50%;
+text-align:center;
+}
+
+.image img{
+max-width:500px;
+width:100%;
+object-fit:contain;
+}
+
+.content{
+width:50%;
+}
+
+.content h1{
+font-size:60px;
+color:#0f172a;
+margin-bottom:20px;
+}
+
+.content h3{
+font-size:28px;
+color:#2563eb;
+margin-bottom:30px;
+}
+
+.content p{
+font-size:18px;
+line-height:1.8;
+color:#555;
+}
+
+.features{
+margin-top:30px;
+}
+
+.features div{
+margin-bottom:15px;
+font-size:18px;
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f4f6f9;
+    overflow-x:hidden;
+}
+
+/* Product Section */
+
+.product{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:80px;
+    padding:80px;
+    background:#ffffff;
+    border-bottom:1px solid #e5e7eb;
+}
+
+/* Left Side Image */
+
+.image{
+    width:50%;
+    text-align:center;
+}
+
+.image img{
+    width:100%;
+    max-width:550px;
+    transition:0.4s;
+}
+
+.image img:hover{
+    transform:scale(1.05);
+}
+
+/* Right Side Content */
+
+.content{
+    width:50%;
+}
+
+.content h1{
+    font-size:60px;
+    color:#0f172a;
+    margin-bottom:20px;
+    font-weight:700;
+}
+
+.content h3{
+    color:#2563eb;
+    font-size:28px;
+    margin-bottom:25px;
+    font-weight:600;
+}
+
+.content p{
+    color:#64748b;
+    font-size:18px;
+    line-height:1.9;
+}
+
+/* Features */
+
+.features{
+    margin-top:35px;
+}
+
+.features div{
+    background:#f8fafc;
+    padding:15px 20px;
+    margin-bottom:15px;
+    border-radius:12px;
+    font-size:18px;
+    color:#334155;
+    box-shadow:0 5px 15px rgba(0,0,0,.05);
+}
+
+/* Alternate Background */
+
+.product:nth-child(even){
+    background:#f8fafc;
+}
+
+/* Scroll Bar */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#e2e8f0;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#2563eb;
+    border-radius:10px;
+}
+
+/* Responsive Design */
+
+@media(max-width:992px){
+
+    .product{
+        flex-direction:column;
+        text-align:center;
+        gap:40px;
+        padding:50px 30px;
+        height: auto; /* height ko auto kar dein taake content ke mutabiq adjust ho */
+    }
+
+    .image{
+        width:100%;
+    }
+
+    /* YE FIX HAI: Image ko mobile screen ke mutabiq resize karein */
+    .image img{
+        width:100%;
+        max-width: 400px; /* Mobile par width control karne ke liye */
+        height: auto;     /* Aspect ratio maintain rakhne ke liye */
+        object-fit: contain;
+    }
+
+    .content{
+        width:100%;
+    }
+
+    .content h1{
+        font-size:42px;
+    }
+
+    .content h3{
+        font-size:24px;
+    }
+
+    .content p{
+        font-size:16px;
+    }
+
+    .features div{
+        font-size:16px;
+    }
+}
+@media(max-width:576px){
+
+.content h1{
+    font-size:34px;
+}
+
+.content h3{
+    font-size:20px;
+}
+
+.image img{
+    max-width:350px;
+}
+
+}
+.product{
+    opacity:0;
+    transform:translateY(100px);
+    transition:1s ease;
+}
+
+.product.show{
+    opacity:1;
+    transform:translateY(0);
+}
